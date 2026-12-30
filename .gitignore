@@ -1,0 +1,10 @@
+# Private development notes and local results
+/internal/
+
+# CMake builds
+/build/
+/build-*/
+/cmake-build-*/
+
+# macOS
+.DS_Store
